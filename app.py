@@ -20,6 +20,8 @@ from layout import inject_styles, render_sidebar
 from views import email_checker, home, results_viewer, url_checker
 
 
+import utils.transport
+import utils.session
 st.set_page_config(
     page_title="Phishing Detection System",
     page_icon="🛡️",
